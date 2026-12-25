@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ルータかんたん接続",
+  "version": "0.1.0",
+  "identifier": "jp.hashito.routersetup",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "ルータかんたん接続",
+        "width": 1000,
+        "height": 700,
+        "minWidth": 760,
+        "minHeight": 540
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "publisher": "株式会社ハシトシステム",
+    "copyright": "© 2026 株式会社ハシトシステム (Hashito System Inc.)",
+    "homepage": "https://hashitosystem.com/",
+    "shortDescription": "ルータを見つけて、つなぐまでお手伝い",
+    "windows": {
+      "allowDowngrades": false,
+      "webviewInstallMode": { "type": "downloadBootstrapper", "silent": true },
+      "nsis": {
+        "installMode": "perMachine",
+        "languages": ["Japanese", "English"]
+      }
+    }
+  }
+}

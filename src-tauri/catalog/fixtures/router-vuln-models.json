@@ -1,0 +1,33 @@
+{
+  "feed": "router-vuln",
+  "updatedAt": "2026-11-27T12:32:10+09:00",
+  "modelCount": 3,
+  "note": "模擬用の小さなフィード（infostock /api/router-vuln/models.json と同じ形）",
+  "models": [
+    {
+      "key": "tp-link/archer-c50",
+      "vendor": "TP-Link",
+      "model": "archer c50",
+      "cves": [
+        { "seq": 9001, "cveId": "CVE-2099-0001", "firmware": [{ "endExcluding": "1.0.5" }], "cvssScore": 9.8, "severity": "CRITICAL", "kev": true, "publishedAt": "2026-11-20", "summary": "TP-Link Archer C50 Command Injection Vulnerability" }
+      ]
+    },
+    {
+      "key": "dlink/dir-878",
+      "vendor": "dlink",
+      "model": "DIR-878",
+      "cves": [
+        { "seq": 9002, "cveId": "CVE-2099-0002", "firmware": [{ "version": "1.20B05" }, { "endIncluding": "1.30" }], "cvssScore": 7.5, "severity": "HIGH", "kev": false, "publishedAt": "2026-11-21", "summary": "Buffer overflow in D-Link DIR-878" }
+      ]
+    },
+    {
+      "key": "tenda/ac7",
+      "vendor": "Tenda",
+      "model": "ac7",
+      "cves": [
+        { "seq": 9003, "cveId": "CVE-2099-0003", "firmware": [], "cvssScore": null, "severity": null, "kev": false, "publishedAt": "2026-11-22", "summary": "Tenda AC7 issue (this vendor is not in the app list)" }
+      ]
+    }
+  ],
+  "unknownModel": []
+}

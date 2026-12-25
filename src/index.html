@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ルータかんたん接続</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="app-icon.svg" width="28" height="28" alt="">
+      <span>ルータかんたん接続</span>
+      <button id="mock-badge" class="tag mock" hidden title="シミュレータの模擬ルータ相手に動いています。Wi-Fi の接続などは実行しません">モック</button>
+      <select id="scenario" class="scenario" hidden aria-label="模擬ルータの場面"></select>
+    </div>
+    <div class="row">
+    <button id="help-open" class="btn link" title="このアプリに出てくる言葉の説明">用語辞典</button>
+    <div class="modes" role="tablist" aria-label="モード">
+      <button id="mode-easy" class="mode on" role="tab" aria-selected="true"></button>
+      <button id="mode-detail" class="mode" role="tab" aria-selected="false"></button>
+    </div>
+    </div>
+  </header>
+  <main id="view"></main>
+  <footer id="foot" class="foot"></footer>
+  <div id="overlay" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

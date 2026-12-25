@@ -1,0 +1,1156 @@
+[
+  {
+    "id": "buffalo-wsr1800ax4s",
+    "vendor": "buffalo",
+    "model": "WSR-1800AX4S",
+    "year": 2021,
+    "kind": "retail",
+    "covers": [
+      "UPnP で機種名",
+      "IPv6 IPoE（v6 プラス）",
+      "MAC の OUI"
+    ],
+    "router": {
+      "mac": "F0:F8:4A:5A:00:10",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "server": "httpd",
+          "realm": "AirStation"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "BUFFALO INC.",
+        "modelName": "AirStation WSR-1800AX4S",
+        "friendlyName": "AirStation WSR-1800AX4S",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "Buffalo-G-5A10",
+      "networks": [
+        {
+          "ssid": "Buffalo-G-5A10",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "Buffalo-G-5A10",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "buffalo",
+      "model": "WSR-1800AX4S",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "buffalo-wxr5950ax12",
+    "vendor": "buffalo",
+    "model": "WXR-5950AX12",
+    "year": 2019,
+    "kind": "retail",
+    "covers": [
+      "PPPoE（UPnP の WANPPPConnection）",
+      "ファームウェア更新で直る脆弱性"
+    ],
+    "router": {
+      "mac": "EC:5A:31:5A:00:11",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "server": "httpd",
+          "title": "WXR-5950AX12"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "BUFFALO INC.",
+        "modelName": "WXR-5950AX12",
+        "friendlyName": "WXR-5950AX12",
+        "wan": "ppp",
+        "externalIp": "198.51.100.7",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "buffalo-home",
+      "networks": [
+        {
+          "ssid": "buffalo-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "buffalo-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "buffalo",
+      "model": "WXR-5950AX12",
+      "minConfidence": 50,
+      "line": "pppoe",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "buffalo-wxr5950ax12-fw",
+    "vendor": "buffalo",
+    "model": "WXR-5950AX12",
+    "year": 2019,
+    "kind": "retail",
+    "covers": [
+      "利用者がファームウェアの版を入れた（新しい版）"
+    ],
+    "router": {
+      "mac": "EC:5A:31:5A:00:12",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "server": "httpd",
+          "title": "WXR-5950AX12"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "BUFFALO INC.",
+        "modelName": "WXR-5950AX12",
+        "friendlyName": "WXR-5950AX12",
+        "wan": "ppp",
+        "externalIp": "198.51.100.7",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "buffalo-home",
+      "networks": [
+        {
+          "ssid": "buffalo-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "buffalo-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "userFirmware": "9.99",
+    "expect": {
+      "vendor": "buffalo",
+      "model": "WXR-5950AX12",
+      "minConfidence": 50,
+      "line": "pppoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "buffalo-whr-g301n",
+    "vendor": "buffalo",
+    "model": "WHR-G301N",
+    "year": 2009,
+    "kind": "retail",
+    "covers": [
+      "古い機種: UPnP なし・realm に機種名",
+      "11n 2.4GHz だけ・WPA（TKIP）"
+    ],
+    "router": {
+      "mac": "F8:94:97:5A:00:13",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "server": "httpd",
+          "realm": "AirStation WHR-G301N"
+        }
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "buffalo-g-old",
+      "networks": [
+        {
+          "ssid": "buffalo-g-old",
+          "freq": 2437,
+          "rssi": -58,
+          "auth": "WpaPsk",
+          "key": "mock-key-0002"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "buffalo",
+      "model": "WHR-G301N",
+      "minConfidence": 50,
+      "line": "unknown",
+      "doubleRouter": false,
+      "advisory": "update",
+      "gap": "Buffalo のサポート終了機種の一覧をまだデータに入れていない（更新で直る扱いになる）"
+    }
+  },
+  {
+    "id": "buffalo-wzr-hp-g300nh",
+    "vendor": "buffalo",
+    "model": "WZR-HP-G300NH",
+    "year": 2009,
+    "kind": "retail",
+    "covers": [
+      "古い機種: WEP の SSID も出している",
+      "UPnP はあるが WAN 情報なし"
+    ],
+    "router": {
+      "mac": "F8:94:97:5A:00:14",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "AirStation WZR-HP-G300NH"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "BUFFALO INC.",
+        "modelName": "WZR-HP-G300NH",
+        "friendlyName": "WZR-HP-G300NH",
+        "wan": null,
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "buffalo-wzr",
+      "networks": [
+        {
+          "ssid": "buffalo-wzr",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0003"
+        },
+        {
+          "ssid": "buffalo-wzr-wep",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "SharedKey80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "buffalo",
+      "model": "WZR-HP-G300NH",
+      "minConfidence": 50,
+      "line": "unknown",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "aterm-wx3000hp",
+    "vendor": "nec-aterm",
+    "model": "Aterm WX3000HP",
+    "year": 2020,
+    "kind": "retail",
+    "covers": [
+      "aterm.me がゲートウェイを指す",
+      "リダイレクトで aterm.me",
+      "IPv6 IPoE"
+    ],
+    "router": {
+      "mac": "F8:B7:97:5A:00:15",
+      "http": [
+        {
+          "port": 80,
+          "status": 302,
+          "location": "http://aterm.me/index.cgi"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NEC Platforms, Ltd.",
+        "modelName": "Aterm WX3000HP",
+        "friendlyName": "Aterm WX3000HP",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1",
+        "modelNumber": "WX3000HP"
+      },
+      "hostnames": [
+        "aterm.me"
+      ]
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "aterm-5a1234-a",
+      "networks": [
+        {
+          "ssid": "aterm-5a1234-a",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-5a1234-a",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "nec-aterm",
+      "model": "WX3000HP",
+      "minConfidence": 80,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "aterm-wx3000hp-fw",
+    "vendor": "nec-aterm",
+    "model": "Aterm WX3000HP",
+    "year": 2020,
+    "kind": "retail",
+    "covers": [
+      "版を入れると、直ったものが外れて「確かめて」だけ残る"
+    ],
+    "router": {
+      "mac": "F8:B7:97:5A:00:16",
+      "http": [
+        {
+          "port": 80,
+          "status": 302,
+          "location": "http://aterm.me/index.cgi"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NEC Platforms, Ltd.",
+        "modelName": "Aterm WX3000HP",
+        "friendlyName": "Aterm WX3000HP",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "aterm.me"
+      ]
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "aterm-home",
+      "networks": [
+        {
+          "ssid": "aterm-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "userFirmware": "2.5.0",
+    "expect": {
+      "vendor": "nec-aterm",
+      "model": "WX3000HP",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  },
+  {
+    "id": "aterm-wg2600hs",
+    "vendor": "nec-aterm",
+    "model": "Aterm WG2600HS",
+    "year": 2017,
+    "kind": "retail",
+    "covers": [
+      "サポート終了機種（メーカー告知 2026-03）",
+      "PPPoE"
+    ],
+    "router": {
+      "mac": "F8:CA:85:5A:00:17",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "WG2600HS"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NEC Platforms, Ltd.",
+        "modelName": "Aterm WG2600HS",
+        "friendlyName": "Aterm WG2600HS",
+        "wan": "ppp",
+        "externalIp": "198.51.100.30",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "aterm.me"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "aterm-home",
+      "networks": [
+        {
+          "ssid": "aterm-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "nec-aterm",
+      "model": "WG2600HS",
+      "minConfidence": 50,
+      "line": "pppoe",
+      "doubleRouter": false,
+      "advisory": "eol"
+    }
+  },
+  {
+    "id": "aterm-wg1200hp2",
+    "vendor": "nec-aterm",
+    "model": "Aterm WG1200HP2",
+    "year": 2016,
+    "kind": "retail",
+    "covers": [
+      "修正版が出ないサポート終了機種"
+    ],
+    "router": {
+      "mac": "F8:CA:85:5A:00:18",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "WG1200HP2"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NEC Platforms, Ltd.",
+        "modelName": "Aterm WG1200HP2",
+        "friendlyName": "Aterm WG1200HP2",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "aterm.me"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "aterm-home",
+      "networks": [
+        {
+          "ssid": "aterm-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "nec-aterm",
+      "model": "WG1200HP2",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "eol"
+    }
+  },
+  {
+    "id": "aterm-wr8370n",
+    "vendor": "nec-aterm",
+    "model": "AtermWR8370N",
+    "year": 2011,
+    "kind": "retail",
+    "covers": [
+      "古い機種: NEC アクセステクニカ時代",
+      "JVN 由来で版の範囲が無い"
+    ],
+    "router": {
+      "mac": "D4:92:34:5A:00:19",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "WR8370N"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NEC AccessTechnica, Ltd.",
+        "modelName": "WR8370N",
+        "friendlyName": "WR8370N",
+        "wan": "ppp",
+        "externalIp": "198.51.100.31",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "aterm-home",
+      "networks": [
+        {
+          "ssid": "aterm-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "nec-aterm",
+      "model": "WR8370N",
+      "minConfidence": 50,
+      "line": "pppoe",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  },
+  {
+    "id": "aterm-wx5400hp-offline",
+    "vendor": "nec-aterm",
+    "model": "Aterm WX5400HP",
+    "year": 2023,
+    "kind": "retail",
+    "covers": [
+      "初期設定前: PPPoE 未設定でネットに出られない"
+    ],
+    "router": {
+      "mac": "F8:B7:97:5A:00:1A",
+      "http": [
+        {
+          "port": 80,
+          "status": 302,
+          "location": "http://aterm.me/"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NEC Platforms, Ltd.",
+        "modelName": "Aterm WX5400HP",
+        "friendlyName": "Aterm WX5400HP",
+        "wan": "ppp",
+        "externalIp": "",
+        "status": "Disconnected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "aterm.me"
+      ]
+    },
+    "pc": {
+      "dns": false,
+      "internet4": false
+    },
+    "wifi": {
+      "connected": "aterm-home",
+      "networks": [
+        {
+          "ssid": "aterm-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "nec-aterm",
+      "model": "WX5400HP",
+      "minConfidence": 50,
+      "line": "offline",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "iodata-wn-ax1167gr",
+    "vendor": "iodata",
+    "model": "WN-AX1167GR",
+    "year": 2015,
+    "kind": "retail",
+    "covers": [
+      "NVD の個別の版（exact）だけの脆弱性"
+    ],
+    "router": {
+      "mac": "34:76:C5:5A:00:1B",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "WN-AX1167GR"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "I-O DATA DEVICE, INC.",
+        "modelName": "WN-AX1167GR",
+        "friendlyName": "WN-AX1167GR",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "iodata-home",
+      "networks": [
+        {
+          "ssid": "iodata-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "iodata-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "iodata",
+      "model": "WN-AX1167GR",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  },
+  {
+    "id": "iodata-wn-dax1800gr",
+    "vendor": "iodata",
+    "model": "WN-DAX1800GR",
+    "year": 2021,
+    "kind": "retail",
+    "covers": [
+      "UPnP 無効・HTTP の title だけ"
+    ],
+    "router": {
+      "mac": "50:41:B9:5A:00:1C",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "I-O DATA WN-DAX1800GR"
+        }
+      ]
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "iodata-home",
+      "networks": [
+        {
+          "ssid": "iodata-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "iodata-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "iodata",
+      "model": "WN-DAX1800GR",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "elecom-wrc-x3200gst3",
+    "vendor": "elecom",
+    "model": "WRC-X3200GST3",
+    "year": 2021,
+    "kind": "retail",
+    "covers": [
+      "エレコム現行機"
+    ],
+    "router": {
+      "mac": "C8:DB:26:5A:00:1D",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "ELECOM WRC-X3200GST3"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "ELECOM CO.,LTD.",
+        "modelName": "WRC-X3200GST3",
+        "friendlyName": "WRC-X3200GST3",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "elecom-home",
+      "networks": [
+        {
+          "ssid": "elecom-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "elecom-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "elecom",
+      "model": "WRC-X3200GST3",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "elecom-wrc-1167gst2",
+    "vendor": "elecom",
+    "model": "WRC-1167GST2",
+    "year": 2019,
+    "kind": "retail",
+    "covers": [
+      "ファームウェア更新で直る脆弱性"
+    ],
+    "router": {
+      "mac": "EC:81:93:5A:00:1E",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "WRC-1167GST2"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "ELECOM CO.,LTD.",
+        "modelName": "WRC-1167GST2",
+        "friendlyName": "WRC-1167GST2",
+        "wan": "ppp",
+        "externalIp": "198.51.100.40",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "elecom-home",
+      "networks": [
+        {
+          "ssid": "elecom-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "elecom-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "elecom",
+      "model": "WRC-1167GST2",
+      "minConfidence": 50,
+      "line": "pppoe",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "logitec-lan-w300n",
+    "vendor": "elecom",
+    "model": "LAN-W300N/R",
+    "year": 2012,
+    "kind": "legacy",
+    "covers": [
+      "ロジテック（エレコムに統合）の古い機種",
+      "HTTP だけ"
+    ],
+    "router": {
+      "mac": "F4:73:35:5A:00:1F",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "Logitec LAN-W300N/R"
+        }
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "logitec-home",
+      "networks": [
+        {
+          "ssid": "logitec-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "logitec-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "elecom",
+      "model": "LAN-W300N",
+      "minConfidence": 30,
+      "line": "unknown",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  }
+]

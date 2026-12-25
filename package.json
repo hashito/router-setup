@@ -1,0 +1,26 @@
+{
+  "name": "router-setup",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "ルータかんたん接続 — ルータを見つけて、管理画面への入り方・回線・脆弱性・Wi-Fi 接続をアシストする Windows アプリ",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "icon": "tauri icon src-tauri/icons/app-icon.svg",
+    "mock": "cargo run --manifest-path src-tauri/Cargo.toml --example mock_routers",
+    "dev:mock": "set ROUTER_SETUP_MOCK=1&& tauri dev",
+    "licenses": "node scripts/gen-licenses.mjs",
+    "data:oui": "node scripts/build-oui.mjs",
+    "data:advisories": "node scripts/build-advisories.mjs",
+    "test": "node scripts/gen-licenses.mjs --check && node --test \"tests/*.test.mjs\" && cargo test --manifest-path src-tauri/Cargo.toml",
+    "test:ui": "node --test \"tests/*.test.mjs\"",
+    "test:sim": "cargo test --manifest-path src-tauri/Cargo.toml simulator -- --ignored --nocapture",
+    "build:msix": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-msix.ps1",
+    "screenshots": "node scripts/store-screenshots.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  },
+  "type": "module"
+}

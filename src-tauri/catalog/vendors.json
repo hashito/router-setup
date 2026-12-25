@@ -1,0 +1,856 @@
+[
+  {
+    "id": "buffalo",
+    "name": "BUFFALO",
+    "nameJa": "バッファロー",
+    "kind": "retail",
+    "ouiOrgs": [
+      "buffalo"
+    ],
+    "match": {
+      "upnp": [
+        "buffalo",
+        "airstation"
+      ],
+      "http": [
+        "airstation",
+        "buffalo"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://192.168.11.1/"
+      ],
+      "user": "admin",
+      "password": "本体のラベル（または付属のセットアップカード）にある「パスワード」。ルータごとにちがいます",
+      "oldPassword": "古い機種は「root」で入るものや、初期パスワードが共通のものがあります。初期のままなら変えましょう",
+      "firstSetup": [
+        "ONU（光回線の機器）とルータの INTERNET 端子をつなぐ",
+        "ルータの電源を入れて、ランプが落ち着くまで 2〜3 分待つ",
+        "パソコンやスマホをルータの Wi-Fi につなぐ（SSID と暗号化キーはラベル）",
+        "管理画面を開くと「インターネット@スタート」が回線の種類を自動で調べる",
+        "PPPoE と言われたら、プロバイダの書類の ID とパスワードを入れる"
+      ],
+      "easyWifi": "AOSS / WPS ボタン",
+      "reset": "本体の RESET ボタンを、ランプが点滅するまで（約 3 秒）押し続ける",
+      "backup": "管理画面の「詳細設定 → 管理 → 設定管理/再起動 → 設定ファイルの保存」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.buffalo.jp/support/"
+    }
+  },
+  {
+    "id": "nec-aterm",
+    "name": "NEC Aterm",
+    "nameJa": "NEC（Aterm）",
+    "kind": "retail",
+    "ouiOrgs": [
+      "nec platforms",
+      "nec accesstechnica",
+      "nec corporation"
+    ],
+    "match": {
+      "upnp": [
+        "aterm",
+        "nec platforms",
+        "nec accesstechnica"
+      ],
+      "http": [
+        "aterm"
+      ],
+      "hostnames": [
+        "aterm.me"
+      ]
+    },
+    "admin": {
+      "urls": [
+        "http://aterm.me/",
+        "http://192.168.10.1/"
+      ],
+      "user": "admin",
+      "password": "本体のラベル（またはセットアップカード）にある「Web PW」。ルータごとにちがいます",
+      "oldPassword": "古い機種は、はじめて管理画面を開いたときに自分でパスワードを決める方式です",
+      "firstSetup": [
+        "ONU とルータの WAN 端子をつなぐ",
+        "ルータ背面の切り替えスイッチが「RT」（ルータ）になっているか見る",
+        "電源を入れて 2〜3 分待つ",
+        "パソコンやスマホをルータの Wi-Fi につなぐ（ラベルのネットワーク名と暗号化キー）",
+        "管理画面の「かんたん設定」が回線（PPPoE / IPv6 IPoE など）を自動で調べる"
+      ],
+      "easyWifi": "らくらく無線スタート（WPS）",
+      "reset": "電源を入れたまま RESET スイッチを、POWER ランプが赤く点滅するまで押し続ける",
+      "backup": "管理画面の「メンテナンス → 設定値の保存＆復元」"
+    },
+    "support": {
+      "name": "サポート（AtermStation）",
+      "url": "https://www.aterm.jp/support/"
+    }
+  },
+  {
+    "id": "iodata",
+    "name": "I-O DATA",
+    "nameJa": "アイ・オー・データ",
+    "kind": "retail",
+    "ouiOrgs": [
+      "i-o data"
+    ],
+    "match": {
+      "upnp": [
+        "i-o data",
+        "iodata"
+      ],
+      "http": [
+        "i-o data",
+        "iodata"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://192.168.0.1/"
+      ],
+      "user": "admin（機種によって不要）",
+      "password": "本体のラベルにある「ログインパスワード」。ラベルに無い古い機種は取扱説明書を見る",
+      "oldPassword": "古い機種は初期パスワードが共通・空のものがあります。初期のままなら変えましょう",
+      "firstSetup": [
+        "ONU とルータの INTERNET 端子をつなぐ",
+        "電源を入れて 2〜3 分待つ",
+        "ルータの Wi-Fi につなぐ",
+        "管理画面を開くと回線の種類を自動で調べる",
+        "PPPoE なら ID とパスワードを入れる"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "本体の RESET ボタンを、ランプが点滅するまで押し続ける",
+      "backup": "管理画面の「設定の保存・復元」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.iodata.jp/support/"
+    }
+  },
+  {
+    "id": "elecom",
+    "name": "ELECOM",
+    "nameJa": "エレコム（ロジテック）",
+    "kind": "retail",
+    "ouiOrgs": [
+      "elecom",
+      "logitec"
+    ],
+    "match": {
+      "upnp": [
+        "elecom",
+        "logitec"
+      ],
+      "http": [
+        "elecom",
+        "logitec"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://192.168.2.1/"
+      ],
+      "user": "admin",
+      "password": "本体のラベル（またはセットアップカード）にある「パスワード」",
+      "oldPassword": "古い機種は初期パスワードが共通（取扱説明書に記載）のものがあります。初期のままなら変えましょう",
+      "firstSetup": [
+        "ONU とルータの INTERNET 端子をつなぐ",
+        "電源を入れて 2〜3 分待つ",
+        "ルータの Wi-Fi につなぐ",
+        "管理画面の「かんたんセットアップ」が回線を自動で調べる",
+        "PPPoE なら ID とパスワードを入れる"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "本体の RESET ボタンを、ランプが変わるまで押し続ける",
+      "backup": "管理画面の「設定の保存・復元」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.elecom.co.jp/support/"
+    }
+  },
+  {
+    "id": "tp-link",
+    "name": "TP-Link",
+    "nameJa": "TP-Link",
+    "kind": "retail",
+    "ouiOrgs": [
+      "tp-link",
+      "mercusys"
+    ],
+    "match": {
+      "upnp": [
+        "tp-link",
+        "archer",
+        "mercusys"
+      ],
+      "http": [
+        "tp-link",
+        "archer",
+        "tl-wr",
+        "mercusys"
+      ],
+      "hostnames": [
+        "tplinkwifi.net",
+        "mwlogin.net"
+      ]
+    },
+    "admin": {
+      "urls": [
+        "http://tplinkwifi.net/",
+        "http://192.168.0.1/"
+      ],
+      "user": "（なし）",
+      "password": "はじめて管理画面を開いたときに自分で決める。メッシュの Deco はスマホの Deco アプリで設定",
+      "oldPassword": "古い機種は初期のユーザー名・パスワードが共通のものがあります。初期のままなら変えましょう",
+      "firstSetup": [
+        "モデム/ONU とルータの WAN 端子をつなぐ",
+        "電源を入れて 2 分ほど待つ",
+        "ルータの Wi-Fi につなぐ（ラベル）",
+        "管理画面でパスワードを決めて「クイックセットアップ」を進める",
+        "回線の種類（PPPoE / 動的 IP / IPv6）を選ぶ"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "本体の RESET ボタンを、ランプが点滅するまで（約 6 秒）押し続ける",
+      "backup": "管理画面の「システムツール → バックアップと復元」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.tp-link.com/jp/support/"
+    }
+  },
+  {
+    "id": "asus",
+    "name": "ASUS",
+    "nameJa": "ASUS",
+    "kind": "retail",
+    "ouiOrgs": [
+      "asustek"
+    ],
+    "match": {
+      "upnp": [
+        "asus",
+        "rt-ax",
+        "rt-ac",
+        "zenwifi"
+      ],
+      "http": [
+        "asus",
+        "asuswrt"
+      ],
+      "hostnames": [
+        "router.asus.com"
+      ]
+    },
+    "admin": {
+      "urls": [
+        "http://router.asus.com/",
+        "http://192.168.50.1/"
+      ],
+      "user": "自分で決める",
+      "password": "はじめて管理画面を開いたときに自分で決める（QIS）",
+      "oldPassword": "古い機種は初期のユーザー名・パスワードが共通のものがあります。初期のままなら変えましょう",
+      "firstSetup": [
+        "ONU とルータの WAN 端子をつなぐ",
+        "電源を入れて 2 分ほど待つ",
+        "ルータの Wi-Fi につなぐ",
+        "管理画面の QIS（クイックインターネットセットアップ）を進める",
+        "回線の種類を選ぶ（自動判別に任せてよい）"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "本体の RESET ボタンを、電源ランプが点滅するまで（約 5〜10 秒）押し続ける",
+      "backup": "管理画面の「管理 → 設定の復元/保存/転送」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.asus.com/jp/support/"
+    }
+  },
+  {
+    "id": "netgear",
+    "name": "NETGEAR",
+    "nameJa": "NETGEAR",
+    "kind": "retail",
+    "ouiOrgs": [
+      "netgear"
+    ],
+    "match": {
+      "upnp": [
+        "netgear",
+        "nighthawk",
+        "orbi"
+      ],
+      "http": [
+        "netgear",
+        "nighthawk",
+        "orbi"
+      ],
+      "hostnames": [
+        "routerlogin.net",
+        "orbilogin.com"
+      ]
+    },
+    "admin": {
+      "urls": [
+        "http://routerlogin.net/",
+        "http://192.168.1.1/"
+      ],
+      "user": "admin",
+      "password": "本体のラベル、または初回に自分で決める。Orbi はスマホのアプリが中心",
+      "oldPassword": "古い機種は初期パスワードが共通のものがあります。初期のままなら変えましょう",
+      "firstSetup": [
+        "モデム/ONU とルータのインターネット端子をつなぐ",
+        "電源を入れて 2 分ほど待つ",
+        "ルータの Wi-Fi につなぐ",
+        "管理画面のセットアップが回線を調べる",
+        "PPPoE なら ID とパスワードを入れる"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "本体の Reset ボタンを、電源ランプが点滅するまで（約 7 秒）押し続ける",
+      "backup": "管理画面の「詳細 → 設定 → バックアップ設定」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.netgear.com/jp/support/"
+    }
+  },
+  {
+    "id": "yamaha",
+    "name": "YAMAHA",
+    "nameJa": "ヤマハ",
+    "kind": "business",
+    "ouiOrgs": [
+      "yamaha"
+    ],
+    "match": {
+      "upnp": [
+        "yamaha",
+        "rtx",
+        "nvr"
+      ],
+      "http": [
+        "yamaha",
+        "rtx",
+        "nvr"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://192.168.100.1/"
+      ],
+      "user": "（機種・設定による）",
+      "password": "はじめて開いたときに自分で決める（新しいファームウェア）。業務用なので、設定した人に確認を",
+      "oldPassword": "古いファームウェアは初期状態でパスワードが無いことがあります。必ず設定しましょう",
+      "firstSetup": [
+        "業務用ルータです。設定した人や管理会社に相談してください",
+        "管理画面の「かんたん設定」で回線を設定できます"
+      ],
+      "easyWifi": "（ルータ本体に Wi-Fi は無い。無線 AP は別）",
+      "reset": "取扱説明書の「初期化」の手順を見る（設定が全部消えます）",
+      "backup": "管理画面の「管理 → 保守 → 設定ファイルの保存」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://network.yamaha.com/support/"
+    }
+  },
+  {
+    "id": "ntt-hgw",
+    "name": "NTT ホームゲートウェイ",
+    "nameJa": "NTT 東日本・西日本（ひかり電話ルータ）",
+    "kind": "isp",
+    "ouiOrgs": [],
+    "match": {
+      "upnp": [
+        "ntt",
+        "pr-400",
+        "pr-500",
+        "pr-600",
+        "rt-400",
+        "rt-500",
+        "rs-500",
+        "rx-600",
+        "xg-100"
+      ],
+      "http": [
+        "ntt",
+        "pr-400",
+        "pr-500",
+        "pr-600",
+        "rx-600",
+        "xg-100",
+        "hgw"
+      ],
+      "hostnames": [
+        "ntt.setup"
+      ]
+    },
+    "admin": {
+      "urls": [
+        "http://ntt.setup:8888/t/",
+        "http://192.168.1.1:8888/t/"
+      ],
+      "user": "user",
+      "password": "はじめて開いたときに自分で決める",
+      "oldPassword": "",
+      "firstSetup": [
+        "回線事業者から貸し出されている機器です",
+        "管理画面の「接続先設定」でプロバイダの ID とパスワードを入れる（IPv4 を PPPoE で使うとき）",
+        "市販のルータを後ろにつなぐなら、市販ルータを「ブリッジ（AP）モード」にする"
+      ],
+      "easyWifi": "無線 LAN カード装着時の WPS ボタン",
+      "reset": "貸し出し機器なので、初期化する前に回線事業者の窓口に相談してください",
+      "backup": "管理画面の「保守 → 設定値の保存」"
+    },
+    "support": {
+      "name": "フレッツ光 サポート",
+      "url": "https://flets.com/"
+    }
+  },
+  {
+    "id": "au-hgw",
+    "name": "au ひかり ホームゲートウェイ",
+    "nameJa": "au ひかり（ホームゲートウェイ）",
+    "kind": "isp",
+    "ouiOrgs": [],
+    "match": {
+      "upnp": [
+        "bl1000hw",
+        "bl3000hw",
+        "bl902hw",
+        "bl900hw",
+        "kddi"
+      ],
+      "http": [
+        "bl1000hw",
+        "bl3000hw",
+        "bl902hw",
+        "bl900hw",
+        "home gateway"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://192.168.0.1/"
+      ],
+      "user": "admin",
+      "password": "本体のラベル、または契約時の書類",
+      "oldPassword": "",
+      "firstSetup": [
+        "回線事業者から貸し出されている機器です。インターネットの設定はほぼ自動です",
+        "市販のルータを後ろにつなぐなら、市販ルータを「ブリッジ（AP）モード」にする"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "貸し出し機器なので、初期化する前に回線事業者の窓口に相談してください",
+      "backup": "（機種による）"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.au.com/support/"
+    }
+  },
+  {
+    "id": "softbank",
+    "name": "SoftBank 光 BB ユニット",
+    "nameJa": "ソフトバンク光（光 BB ユニット）",
+    "kind": "isp",
+    "ouiOrgs": [],
+    "match": {
+      "upnp": [
+        "bb unit",
+        "bbユニット",
+        "e-wmta",
+        "softbank"
+      ],
+      "http": [
+        "bb unit",
+        "e-wmta",
+        "softbank"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://172.16.255.254/"
+      ],
+      "user": "（契約時の書類を見る）",
+      "password": "契約時の書類、または本体のラベル",
+      "oldPassword": "",
+      "firstSetup": [
+        "回線事業者から貸し出されている機器です。インターネットの設定は自動です",
+        "市販のルータを後ろにつなぐなら、市販ルータを「ブリッジ（AP）モード」にする"
+      ],
+      "easyWifi": "WPS ボタン（無線 LAN パック）",
+      "reset": "貸し出し機器なので、初期化する前に回線事業者の窓口に相談してください",
+      "backup": "（機種による）"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.softbank.jp/support/"
+    }
+  },
+  {
+    "id": "nuro",
+    "name": "NURO 光 ONU",
+    "nameJa": "NURO 光（貸し出し ONU）",
+    "kind": "isp",
+    "ouiOrgs": [],
+    "match": {
+      "upnp": [
+        "nuro",
+        "zxhn",
+        "f660",
+        "hg8045"
+      ],
+      "http": [
+        "nuro",
+        "zxhn",
+        "f660",
+        "hg8045"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://192.168.1.1/"
+      ],
+      "user": "admin",
+      "password": "本体のラベル",
+      "oldPassword": "",
+      "firstSetup": [
+        "回線事業者から貸し出されている機器です。インターネットの設定は自動です",
+        "市販のルータを後ろにつなぐなら、市販ルータを「ブリッジ（AP）モード」にする"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "貸し出し機器なので、初期化する前に回線事業者の窓口に相談してください",
+      "backup": "（機種による）"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.nuro.jp/"
+    }
+  },
+  {
+    "id": "linksys",
+    "name": "Linksys",
+    "nameJa": "Linksys",
+    "kind": "retail",
+    "ouiOrgs": [
+      "linksys",
+      "belkin"
+    ],
+    "match": {
+      "upnp": [
+        "linksys",
+        "velop"
+      ],
+      "http": [
+        "linksys",
+        "velop"
+      ],
+      "hostnames": [
+        "myrouter.local"
+      ]
+    },
+    "admin": {
+      "urls": [
+        "http://myrouter.local/",
+        "http://192.168.1.1/"
+      ],
+      "user": "admin",
+      "password": "はじめて開いたときに自分で決める。Velop はスマホのアプリで設定",
+      "oldPassword": "古い機種は初期パスワードが共通（admin）のものがあります。初期のままなら変えましょう",
+      "firstSetup": [
+        "モデム/ONU とルータのインターネット端子をつなぐ",
+        "ルータの Wi-Fi につなぐ",
+        "管理画面（またはアプリ）のセットアップを進める"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "本体の Reset ボタンを、ランプが点滅するまで（約 10 秒）押し続ける",
+      "backup": "管理画面の「トラブルシューティング → 診断 → バックアップ」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://support.linksys.com/"
+    }
+  },
+  {
+    "id": "fritz",
+    "name": "FRITZ!Box",
+    "nameJa": "FRITZ!（AVM）",
+    "kind": "retail",
+    "ouiOrgs": [
+      "avm audiovisuelles",
+      "avm gmbh"
+    ],
+    "match": {
+      "upnp": [
+        "fritz",
+        "avm"
+      ],
+      "http": [
+        "fritz"
+      ],
+      "hostnames": [
+        "fritz.box"
+      ]
+    },
+    "admin": {
+      "urls": [
+        "http://fritz.box/",
+        "http://192.168.178.1/"
+      ],
+      "user": "（自動）",
+      "password": "本体の裏のラベルにある「FRITZ!Box password」",
+      "oldPassword": "",
+      "firstSetup": [
+        "ルータの Wi-Fi につなぐ",
+        "管理画面のウィザードで回線の種類を選ぶ"
+      ],
+      "easyWifi": "WPS（Connect / WPS ボタン）",
+      "reset": "管理画面から初期化するか、取扱説明書の手順で",
+      "backup": "管理画面の「システム → バックアップ」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://fritz.com/"
+    }
+  },
+  {
+    "id": "d-link",
+    "name": "D-Link",
+    "nameJa": "D-Link",
+    "kind": "retail",
+    "ouiOrgs": [
+      "d-link"
+    ],
+    "match": {
+      "upnp": [
+        "d-link",
+        "dir-"
+      ],
+      "http": [
+        "d-link",
+        "dir-"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://192.168.0.1/"
+      ],
+      "user": "admin",
+      "password": "本体のラベル、または初回に自分で決める",
+      "oldPassword": "古い機種は初期パスワードが空・共通のものがあります。初期のままなら変えましょう",
+      "firstSetup": [
+        "モデム/ONU とルータのインターネット端子をつなぐ",
+        "ルータの Wi-Fi につなぐ",
+        "管理画面のセットアップウィザードを進める"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "本体の Reset ボタンを約 10 秒押し続ける",
+      "backup": "管理画面の「ツール → システム → 設定の保存」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.dlink-japan.com/"
+    }
+  },
+  {
+    "id": "apple",
+    "name": "Apple AirMac",
+    "nameJa": "Apple（AirMac）",
+    "kind": "legacy",
+    "ouiOrgs": [
+      "apple"
+    ],
+    "match": {
+      "upnp": [
+        "airport",
+        "airmac"
+      ],
+      "http": [],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [],
+      "user": "（なし）",
+      "password": "管理画面はブラウザではなく「AirMac ユーティリティ」で開く。パスワードは設定した人が決めたもの",
+      "oldPassword": "",
+      "firstSetup": [
+        "Apple は AirMac の販売とサポートを終えています。買い替えを考えましょう",
+        "設定は Mac / iPhone の「AirMac ユーティリティ」で行います"
+      ],
+      "easyWifi": "（なし）",
+      "reset": "本体の RESET ボタンを、ランプが早く点滅するまで（約 5 秒）押し続ける",
+      "backup": "AirMac ユーティリティの「ファイル → 設定を書き出す」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://support.apple.com/"
+    }
+  },
+  {
+    "id": "corega",
+    "name": "corega",
+    "nameJa": "コレガ（アライドテレシス）",
+    "kind": "retail",
+    "ouiOrgs": [
+      "corega"
+    ],
+    "match": {
+      "upnp": [
+        "corega",
+        "cg-wlr"
+      ],
+      "http": [
+        "corega",
+        "cg-wlr"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [
+        "http://192.168.1.1/"
+      ],
+      "user": "root",
+      "password": "取扱説明書を見る（初期パスワードが共通・空の機種が多い）",
+      "oldPassword": "初期パスワードが共通・空の機種が多いです。初期のままなら変えましょう",
+      "firstSetup": [
+        "ルータの Wi-Fi につなぐ",
+        "管理画面のかんたん設定を進める",
+        "古い機種はファームウェアの更新が終わっていることがあります。型番でサポート情報を確かめましょう"
+      ],
+      "easyWifi": "WPS ボタン（機種による）",
+      "reset": "本体の INIT/RESET ボタンを長押しする",
+      "backup": "（機種による）"
+    },
+    "support": {
+      "name": "コレガ製品情報（アライドテレシス）",
+      "url": "https://www.allied-telesis.co.jp/products/corega/"
+    }
+  },
+  {
+    "id": "planex",
+    "name": "PLANEX",
+    "nameJa": "プラネックス",
+    "kind": "legacy",
+    "ouiOrgs": [
+      "planex"
+    ],
+    "match": {
+      "upnp": [
+        "planex",
+        "mzk-"
+      ],
+      "http": [
+        "planex",
+        "mzk-"
+      ],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [],
+      "user": "admin",
+      "password": "取扱説明書を見る（初期パスワードが共通の機種があります）",
+      "oldPassword": "初期パスワードが共通の機種があります。初期のままなら変えましょう",
+      "firstSetup": [
+        "ルータの Wi-Fi につなぐ",
+        "管理画面のかんたん設定を進める"
+      ],
+      "easyWifi": "WPS ボタン（機種による）",
+      "reset": "本体の RESET ボタンを長押しする",
+      "backup": "（機種による）"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.planex.co.jp/support/"
+    }
+  },
+  {
+    "id": "google",
+    "name": "Google Nest Wifi",
+    "nameJa": "Google（Nest Wifi）",
+    "kind": "retail",
+    "ouiOrgs": [
+      "google"
+    ],
+    "match": {
+      "upnp": [
+        "google",
+        "nest wifi",
+        "google wifi"
+      ],
+      "http": [],
+      "hostnames": []
+    },
+    "admin": {
+      "urls": [],
+      "user": "（Google アカウント）",
+      "password": "ブラウザの管理画面はありません。スマホの Google Home アプリで設定します",
+      "oldPassword": "",
+      "firstSetup": [
+        "スマホに Google Home アプリを入れる",
+        "アプリの手順どおりに追加する"
+      ],
+      "easyWifi": "（なし）",
+      "reset": "本体のリセットボタンを約 10 秒押し続ける",
+      "backup": "（アプリに保存される）"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://support.google.com/googlenest/"
+    }
+  },
+  {
+    "id": "synology",
+    "name": "Synology",
+    "nameJa": "Synology",
+    "kind": "retail",
+    "ouiOrgs": [
+      "synology"
+    ],
+    "match": {
+      "upnp": [
+        "synology",
+        "rt2600",
+        "rt6600",
+        "wrx560"
+      ],
+      "http": [
+        "synology",
+        "srm"
+      ],
+      "hostnames": [
+        "router.synology.com"
+      ]
+    },
+    "admin": {
+      "urls": [
+        "http://router.synology.com/",
+        "http://192.168.1.1:8000/"
+      ],
+      "user": "自分で決める",
+      "password": "はじめて開いたときに自分で決める",
+      "oldPassword": "",
+      "firstSetup": [
+        "モデム/ONU とルータの WAN 端子をつなぐ",
+        "ルータの Wi-Fi につなぐ",
+        "SRM のセットアップウィザードを進める"
+      ],
+      "easyWifi": "WPS ボタン",
+      "reset": "本体の RESET ボタンを約 10 秒押し続ける",
+      "backup": "SRM の「コントロールパネル → システム → 構成のバックアップ」"
+    },
+    "support": {
+      "name": "サポート",
+      "url": "https://www.synology.com/ja-jp/support"
+    }
+  }
+]

@@ -1,0 +1,218 @@
+{
+  "_comment": "メーカーの告知を人が読んで書いた注意情報。build-advisories.mjs が NVD / CISA KEV の分と合わせて advisories.json を作る。checked はページを確かめた日。",
+  "advisories": [
+    {
+      "id": "aterm-2026-03-eol",
+      "vendor": "nec-aterm",
+      "title": "LAN 側からの不正アクセスの脆弱性（サポート終了機種）",
+      "published": "2026-03-26",
+      "checked": "2026-11-23",
+      "severity": "high",
+      "eol": true,
+      "kev": false,
+      "cves": [
+        "CVE-2026-4309",
+        "CVE-2026-4320",
+        "CVE-2026-4321",
+        "CVE-2026-4322"
+      ],
+      "url": "https://aterm.jp/support/tech/2026/0326-2.html",
+      "jvn": "https://jvn.jp/jp/JVN89339669/",
+      "source": "NEC プラットフォームズ",
+      "models": [
+        {
+          "model": "WG2600HS",
+          "fixed": "1.7.2"
+        },
+        {
+          "model": "WF1200CR",
+          "fixed": "1.6.0"
+        },
+        {
+          "model": "WG1900HP2",
+          "noFix": true
+        },
+        {
+          "model": "WG1900HP",
+          "noFix": true
+        },
+        {
+          "model": "WG1800HP3",
+          "noFix": true
+        },
+        {
+          "model": "WG1200HS3",
+          "noFix": true
+        },
+        {
+          "model": "WG1200HS2",
+          "noFix": true
+        },
+        {
+          "model": "WG1200HP3",
+          "noFix": true
+        },
+        {
+          "model": "WG1200HP2",
+          "noFix": true
+        }
+      ]
+    },
+    {
+      "id": "aterm-2026-03",
+      "vendor": "nec-aterm",
+      "title": "LAN 側からの不正アクセスの脆弱性",
+      "published": "2026-03-26",
+      "checked": "2026-11-23",
+      "severity": "high",
+      "eol": false,
+      "kev": false,
+      "cves": [
+        "CVE-2026-4309",
+        "CVE-2026-4320",
+        "CVE-2026-4321",
+        "CVE-2026-4322",
+        "CVE-2026-4619"
+      ],
+      "url": "https://aterm.jp/support/tech/2026/0326.html",
+      "jvn": "https://jvn.jp/jp/JVN89339669/",
+      "source": "NEC プラットフォームズ",
+      "models": [
+        {
+          "model": "WX3600HP",
+          "fixed": "1.5.3",
+          "auto": true
+        },
+        {
+          "model": "WX3000HP2",
+          "fixed": "1.3.2",
+          "auto": true
+        },
+        {
+          "model": "WX3000HP",
+          "fixed": "2.5.0",
+          "auto": true
+        },
+        {
+          "model": "WX1500HP",
+          "fixed": "1.4.2",
+          "auto": true
+        },
+        {
+          "model": "WG2600HP4",
+          "fixed": "1.4.2",
+          "auto": true
+        },
+        {
+          "model": "WG2600HM4",
+          "fixed": "1.4.2",
+          "auto": true
+        },
+        {
+          "model": "WG2600HS2",
+          "fixed": "1.3.2",
+          "auto": true
+        },
+        {
+          "model": "WG1200CR",
+          "fixed": "1.5.0"
+        },
+        {
+          "model": "WG1800HP4",
+          "noFix": true
+        },
+        {
+          "model": "WG1200HS4",
+          "noFix": true
+        },
+        {
+          "model": "WG1200HP4",
+          "noFix": true
+        },
+        {
+          "model": "W1200EX",
+          "noFix": true
+        },
+        {
+          "model": "W1200EX-MS",
+          "noFix": true
+        }
+      ]
+    },
+    {
+      "id": "aterm-2025-01",
+      "vendor": "nec-aterm",
+      "title": "LAN 側からの不正アクセスの脆弱性",
+      "published": "2025-01-15",
+      "checked": "2026-11-23",
+      "severity": "high",
+      "eol": false,
+      "kev": false,
+      "cves": [
+        "CVE-2025-0354",
+        "CVE-2025-0355",
+        "CVE-2025-0356"
+      ],
+      "url": "https://aterm.jp/support/tech/2025/0115.html",
+      "jvn": "https://jvn.jp/jp/JVN65447879/",
+      "source": "NEC プラットフォームズ",
+      "models": [
+        {
+          "model": "WX4200D5",
+          "fixed": "1.2.4",
+          "auto": true
+        },
+        {
+          "model": "WX3600HP",
+          "fixed": "1.5.3",
+          "auto": true
+        },
+        {
+          "model": "WX3000HP",
+          "fixed": "2.4.2",
+          "auto": true
+        },
+        {
+          "model": "WX1500HP",
+          "fixed": "1.4.2",
+          "auto": true
+        },
+        {
+          "model": "WG2600HP4",
+          "fixed": "1.4.2",
+          "auto": true
+        },
+        {
+          "model": "WG2600HM4",
+          "fixed": "1.4.2",
+          "auto": true
+        },
+        {
+          "model": "WG2600HS2",
+          "fixed": "1.3.2",
+          "auto": true
+        },
+        {
+          "model": "WG2600HS",
+          "fixed": "1.7.2"
+        },
+        {
+          "model": "WG1200CR",
+          "fixed": "1.5.0"
+        },
+        {
+          "model": "WF1200CR",
+          "fixed": "1.6.0"
+        }
+      ]
+    }
+  ],
+  "vendorEol": [
+    {
+      "vendor": "apple",
+      "note": "Apple は AirMac（AirPort）ベースステーションの販売とサポートを終えています。",
+      "checked": "2026-11-23",
+      "url": "https://support.apple.com/"
+    }
+  ]
+}

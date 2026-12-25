@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "tplink-archer-ax73",
+    "vendor": "tp-link",
+    "model": "Archer AX73",
+    "year": 2021,
+    "kind": "retail",
+    "covers": [
+      "tplinkwifi.net",
+      "現行機"
+    ],
+    "router": {
+      "mac": "FC:D7:33:5A:00:20",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "TP-Link"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "TP-Link",
+        "modelName": "Archer AX73",
+        "friendlyName": "Archer AX73",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1",
+        "modelNumber": "1.0"
+      },
+      "hostnames": [
+        "tplinkwifi.net"
+      ]
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "tplink-home",
+      "networks": [
+        {
+          "ssid": "tplink-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "tplink-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "tp-link",
+      "model": "Archer AX73",
+      "minConfidence": 80,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "tplink-archer-c7",
+    "vendor": "tp-link",
+    "model": "Archer C7",
+    "year": 2014,
+    "kind": "retail",
+    "covers": [
+      "悪用が確認された脆弱性（CISA KEV）"
+    ],
+    "router": {
+      "mac": "F8:D1:11:5A:00:21",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "TP-LINK"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "TP-LINK",
+        "modelName": "Archer C7",
+        "friendlyName": "Archer C7",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1",
+        "modelNumber": "5.0"
+      },
+      "hostnames": [
+        "tplinkwifi.net"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "tplink-home",
+      "networks": [
+        {
+          "ssid": "tplink-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "tplink-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "tp-link",
+      "model": "Archer C7",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "kev"
+    }
+  },
+  {
+    "id": "tplink-tl-wr841n",
+    "vendor": "tp-link",
+    "model": "TL-WR841N",
+    "year": 2012,
+    "kind": "retail",
+    "covers": [
+      "KEV・ボットネットに使われた機種",
+      "古い realm"
+    ],
+    "router": {
+      "mac": "FC:CA:10:5A:00:22",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "TP-LINK Wireless N Router WR841N"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "TP-LINK",
+        "modelName": "TL-WR841N",
+        "friendlyName": "TL-WR841N",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1",
+        "modelNumber": "14.0"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "tplink-home",
+      "networks": [
+        {
+          "ssid": "tplink-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "tplink-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "tp-link",
+      "model": "TL-WR841N",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "kev"
+    }
+  },
+  {
+    "id": "tplink-deco-x50",
+    "vendor": "tp-link",
+    "model": "Deco X50",
+    "year": 2021,
+    "kind": "mesh",
+    "covers": [
+      "メッシュ: 管理はアプリ・ブラウザ画面は限定"
+    ],
+    "router": {
+      "mac": "FC:D7:33:5A:00:23",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "Deco"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "TP-Link",
+        "modelName": "Deco X50",
+        "friendlyName": "Deco X50",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "tplink-home",
+      "networks": [
+        {
+          "ssid": "tplink-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "tplink-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "tp-link",
+      "model": "Deco X50",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "mercusys-mr70x",
+    "vendor": "tp-link",
+    "model": "MERCUSYS MR70X",
+    "year": 2021,
+    "kind": "retail",
+    "covers": [
+      "TP-Link 傘下のブランド・mwlogin.net"
+    ],
+    "router": {
+      "mac": "F8:D1:11:5A:00:24",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "MERCUSYS"
+        }
+      ],
+      "hostnames": [
+        "mwlogin.net"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "mercusys-home",
+      "networks": [
+        {
+          "ssid": "mercusys-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "mercusys-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "tp-link",
+      "model": null,
+      "minConfidence": 40,
+      "line": "unknown",
+      "doubleRouter": false,
+      "advisory": "no-model",
+      "gap": "MERCUSYS の型番は管理画面に出ず、UPnP も無いので機種まで分からない（メーカーまで）"
+    }
+  },
+  {
+    "id": "asus-rt-ax86u",
+    "vendor": "asus",
+    "model": "RT-AX86U",
+    "year": 2020,
+    "kind": "retail",
+    "covers": [
+      "router.asus.com",
+      "Server ヘッダ httpd/2.0",
+      "PPPoE"
+    ],
+    "router": {
+      "mac": "FC:C2:33:5A:00:25",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "server": "httpd/2.0",
+          "title": "ASUS Login"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "ASUSTeK Computer Inc.",
+        "modelName": "RT-AX86U",
+        "friendlyName": "RT-AX86U",
+        "wan": "ppp",
+        "externalIp": "198.51.100.50",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1",
+        "modelNumber": "3.0.0.4"
+      },
+      "hostnames": [
+        "router.asus.com"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "asus-home",
+      "networks": [
+        {
+          "ssid": "asus-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "asus-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "asus",
+      "model": "RT-AX86U",
+      "minConfidence": 80,
+      "line": "pppoe",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "asus-rt-ac68u",
+    "vendor": "asus",
+    "model": "RT-AC68U",
+    "year": 2013,
+    "kind": "retail",
+    "covers": [
+      "長く売られた定番機・ASUS の版の付け方"
+    ],
+    "router": {
+      "mac": "F8:32:E4:5A:00:26",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "server": "httpd/2.0",
+          "title": "ASUS Login"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "ASUSTeK Computer Inc.",
+        "modelName": "RT-AC68U",
+        "friendlyName": "RT-AC68U",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "asus-home",
+      "networks": [
+        {
+          "ssid": "asus-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "asus-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "userFirmware": "3.0.0.4.386_51665",
+    "expect": {
+      "vendor": "asus",
+      "model": "RT-AC68U",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "asus-zenwifi-xt8",
+    "vendor": "asus",
+    "model": "ZenWiFi XT8",
+    "year": 2020,
+    "kind": "mesh",
+    "covers": [
+      "メッシュ・型番が2語"
+    ],
+    "router": {
+      "mac": "FC:34:97:5A:00:27",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "ASUS Login"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "ASUSTeK Computer Inc.",
+        "modelName": "ZenWiFi XT8",
+        "friendlyName": "ZenWiFi XT8",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "asus-home",
+      "networks": [
+        {
+          "ssid": "asus-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "asus-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "asus",
+      "model": "ZenWiFi XT8",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "netgear-r7000",
+    "vendor": "netgear",
+    "model": "Nighthawk R7000",
+    "year": 2013,
+    "kind": "retail",
+    "covers": [
+      "KEV あり・routerlogin.net"
+    ],
+    "router": {
+      "mac": "E4:F4:C6:5A:00:28",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "NETGEAR R7000"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NETGEAR, Inc.",
+        "modelName": "R7000",
+        "friendlyName": "NETGEAR R7000",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "routerlogin.net"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "netgear-home",
+      "networks": [
+        {
+          "ssid": "netgear-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "netgear-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "netgear",
+      "model": "R7000",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "kev"
+    }
+  },
+  {
+    "id": "netgear-orbi-rbr750",
+    "vendor": "netgear",
+    "model": "Orbi RBR750",
+    "year": 2019,
+    "kind": "mesh",
+    "covers": [
+      "メッシュ・orbilogin.com"
+    ],
+    "router": {
+      "mac": "E8:FC:AF:5A:00:29",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "NETGEAR Orbi"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NETGEAR, Inc.",
+        "modelName": "RBR750",
+        "friendlyName": "RBR750",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "orbilogin.com"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "netgear-home",
+      "networks": [
+        {
+          "ssid": "netgear-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "netgear-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "netgear",
+      "model": "RBR750",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "linksys-e8450",
+    "vendor": "linksys",
+    "model": "E8450",
+    "year": 2020,
+    "kind": "retail",
+    "covers": [
+      "Linksys Smart Wi-Fi"
+    ],
+    "router": {
+      "mac": "E8:9F:80:5A:00:2A",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "Linksys Smart Wi-Fi"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "Linksys",
+        "modelName": "E8450",
+        "friendlyName": "E8450",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "linksys-home",
+      "networks": [
+        {
+          "ssid": "linksys-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "linksys-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "linksys",
+      "model": "E8450",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  },
+  {
+    "id": "linksys-wrt54gl",
+    "vendor": "linksys",
+    "model": "WRT54GL",
+    "year": 2005,
+    "kind": "legacy",
+    "covers": [
+      "とても古い機種・WPA（TKIP）"
+    ],
+    "router": {
+      "mac": "D8:EC:5E:5A:00:2B",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "WRT54GL"
+        }
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "linksys",
+      "networks": [
+        {
+          "ssid": "linksys",
+          "freq": 2437,
+          "rssi": -66,
+          "auth": "WpaPsk",
+          "key": "mock-key-0004"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "linksys",
+      "model": "WRT54GL",
+      "minConfidence": 20,
+      "line": "unknown",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  },
+  {
+    "id": "fritz-7530",
+    "vendor": "fritz",
+    "model": "FRITZ!Box 7530",
+    "year": 2019,
+    "kind": "retail",
+    "covers": [
+      "fritz.box・型番が数字だけ"
+    ],
+    "router": {
+      "mac": "E0:28:6D:5A:00:2C",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "FRITZ!Box"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "AVM Berlin",
+        "modelName": "FRITZ!Box 7530",
+        "friendlyName": "FRITZ!Box 7530",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "fritz.box"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "fritz-home",
+      "networks": [
+        {
+          "ssid": "fritz-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "fritz-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "fritz",
+      "model": "FRITZ!Box 7530",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "dlink-dir-859",
+    "vendor": "d-link",
+    "model": "DIR-859",
+    "year": 2015,
+    "kind": "legacy",
+    "covers": [
+      "KEV・サポート終了（CISA のメモ）"
+    ],
+    "router": {
+      "mac": "FC:75:16:5A:00:2D",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "D-LINK SYSTEMS, INC. | WIRELESS ROUTER | LOGIN"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "D-Link",
+        "modelName": "DIR-859",
+        "friendlyName": "DIR-859",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "dlink-home",
+      "networks": [
+        {
+          "ssid": "dlink-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "dlink-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "d-link",
+      "model": "DIR-859",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "kev"
+    }
+  },
+  {
+    "id": "synology-rt2600ac",
+    "vendor": "synology",
+    "model": "RT2600ac",
+    "year": 2017,
+    "kind": "retail",
+    "covers": [
+      "SRM・8000 番"
+    ],
+    "router": {
+      "mac": "90:09:D0:5A:00:2E",
+      "http": [
+        {
+          "port": 80,
+          "status": 302,
+          "location": "http://router.synology.com:8000/"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "Synology Inc.",
+        "modelName": "RT2600ac",
+        "friendlyName": "RT2600ac",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "router.synology.com"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "synology-home",
+      "networks": [
+        {
+          "ssid": "synology-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "synology-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "synology",
+      "model": "RT2600ac",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "google-nest-wifi",
+    "vendor": "google",
+    "model": "Google Nest Wifi",
+    "year": 2019,
+    "kind": "mesh",
+    "covers": [
+      "ブラウザの管理画面なし・UPnP の名前だけ"
+    ],
+    "router": {
+      "mac": "FC:91:5D:5A:00:2F",
+      "upnp": {
+        "manufacturer": "Google",
+        "modelName": "Google Nest Wifi",
+        "friendlyName": "Nest Wifi",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1",
+        "modelNumber": "H2D"
+      }
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "google-home",
+      "networks": [
+        {
+          "ssid": "google-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "google-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "google",
+      "model": "Nest Wifi",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  }
+]

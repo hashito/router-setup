@@ -1,0 +1,600 @@
+[
+  {
+    "id": "apple-airmac-extreme",
+    "vendor": "apple",
+    "model": "AirMac Extreme",
+    "year": 2013,
+    "kind": "legacy",
+    "covers": [
+      "販売・サポート終了（メーカー単位）",
+      "ブラウザの管理画面なし"
+    ],
+    "router": {
+      "mac": "FC:E9:98:5A:00:32",
+      "upnp": {
+        "manufacturer": "Apple Inc.",
+        "modelName": "AirPort Extreme",
+        "friendlyName": "AirPort Extreme",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1",
+        "modelNumber": "A1521"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "apple-home",
+      "networks": [
+        {
+          "ssid": "apple-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "apple-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "apple",
+      "model": "A1521",
+      "minConfidence": 40,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "eol"
+    }
+  },
+  {
+    "id": "corega-cg-wlr300nm",
+    "vendor": "corega",
+    "model": "CG-WLR300NM",
+    "year": 2010,
+    "kind": "retail",
+    "covers": [
+      "古い機種"
+    ],
+    "router": {
+      "mac": "00:26:87:5A:00:33",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "corega CG-WLR300NM"
+        }
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "corega-home",
+      "networks": [
+        {
+          "ssid": "corega-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "corega-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "corega",
+      "model": "CG-WLR300NM",
+      "minConfidence": 50,
+      "line": "unknown",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "planex-mzk-mf300n",
+    "vendor": "planex",
+    "model": "MZK-MF300N",
+    "year": 2010,
+    "kind": "legacy",
+    "covers": [
+      "古い機種・UPnP の manufacturer だけ"
+    ],
+    "router": {
+      "mac": "E0:9D:B8:5A:00:34",
+      "upnp": {
+        "manufacturer": "PLANEX COMMUNICATIONS INC.",
+        "modelName": "MZK-MF300N",
+        "friendlyName": "MZK-MF300N",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "planex-home",
+      "networks": [
+        {
+          "ssid": "planex-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "planex-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "planex",
+      "model": "MZK-MF300N",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  },
+  {
+    "id": "unknown-generic",
+    "vendor": null,
+    "model": "（不明な機器）",
+    "year": 2020,
+    "kind": "none",
+    "covers": [
+      "手がかりなし: ランダム MAC・UPnP なし・title が Login だけ"
+    ],
+    "router": {
+      "mac": "02:5A:00:00:00:01",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "Login"
+        }
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "unknown-home",
+      "networks": [
+        {
+          "ssid": "unknown-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "unknown-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": null,
+      "model": null,
+      "minConfidence": 0,
+      "line": "unknown",
+      "doubleRouter": false,
+      "advisory": "no-vendor"
+    }
+  },
+  {
+    "id": "not-connected",
+    "vendor": null,
+    "model": "（ルータにつながっていない）",
+    "year": 2026,
+    "kind": "none",
+    "covers": [
+      "新しいルータを買ってきたところ: Wi-Fi 一覧から選ぶ",
+      "WPS ボタン"
+    ],
+    "router": null,
+    "pc": {
+      "connected": false
+    },
+    "wifi": {
+      "connected": null,
+      "networks": [
+        {
+          "ssid": "Buffalo-G-5A99",
+          "freq": 5180,
+          "rssi": -48,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0005",
+          "wps": true
+        },
+        {
+          "ssid": "Buffalo-A-5A99",
+          "freq": 2437,
+          "rssi": -50,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0005",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -80,
+          "auth": "RsnaPsk"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": null,
+      "model": null,
+      "minConfidence": 0,
+      "line": "no-gateway",
+      "doubleRouter": false,
+      "advisory": "no-vendor"
+    }
+  },
+  {
+    "id": "location-denied",
+    "vendor": "buffalo",
+    "model": "WSR-3200AX4S",
+    "year": 2022,
+    "kind": "retail",
+    "covers": [
+      "位置情報の許可がなく Wi-Fi 一覧が空"
+    ],
+    "router": {
+      "mac": "F0:F8:4A:5A:00:35",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "AirStation"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "BUFFALO INC.",
+        "modelName": "WSR-3200AX4S",
+        "friendlyName": "WSR-3200AX4S",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "Buffalo-G-5A20",
+      "locationDenied": true,
+      "networks": [
+        {
+          "ssid": "Buffalo-G-5A20",
+          "freq": 5180,
+          "rssi": -50,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0006"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "buffalo",
+      "model": "WSR-3200AX4S",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  },
+  {
+    "id": "double-router-buffalo",
+    "vendor": "buffalo",
+    "model": "WSR-1800AX4S",
+    "year": 2021,
+    "kind": "retail",
+    "covers": [
+      "二重ルータ: HGW の下でルータモード（WAN 側がプライベート IP）"
+    ],
+    "router": {
+      "mac": "F0:F8:4A:5A:00:36",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "AirStation"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "BUFFALO INC.",
+        "modelName": "AirStation WSR-1800AX4S",
+        "friendlyName": "AirStation WSR-1800AX4S",
+        "wan": "ip",
+        "externalIp": "192.168.1.3",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "double-home",
+      "networks": [
+        {
+          "ssid": "double-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "double-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "buffalo",
+      "model": "WSR-1800AX4S",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": true,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "cgnat-asus",
+    "vendor": "asus",
+    "model": "RT-AX3000",
+    "year": 2020,
+    "kind": "retail",
+    "covers": [
+      "WAN 側が共有アドレス（100.64/10）= 上にもう1段 NAT"
+    ],
+    "router": {
+      "mac": "FC:C2:33:5A:00:37",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "ASUS Login"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "ASUSTeK Computer Inc.",
+        "modelName": "RT-AX3000",
+        "friendlyName": "RT-AX3000",
+        "wan": "ip",
+        "externalIp": "100.72.0.15",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "router.asus.com"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "cgnat-home",
+      "networks": [
+        {
+          "ssid": "cgnat-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "cgnat-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "asus",
+      "model": "RT-AX3000",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": true,
+      "advisory": "update"
+    }
+  },
+  {
+    "id": "dns-only-broken",
+    "vendor": "tp-link",
+    "model": "Archer AX10",
+    "year": 2019,
+    "kind": "retail",
+    "covers": [
+      "DNS は引けるがネットに出られない"
+    ],
+    "router": {
+      "mac": "FC:D7:33:5A:00:38",
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "TP-Link"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "TP-Link",
+        "modelName": "Archer AX10",
+        "friendlyName": "Archer AX10",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "tplinkwifi.net"
+      ]
+    },
+    "pc": {
+      "dns": true,
+      "internet4": false
+    },
+    "wifi": {
+      "connected": "dns-home",
+      "networks": [
+        {
+          "ssid": "dns-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "dns-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "tp-link",
+      "model": "Archer AX10",
+      "minConfidence": 50,
+      "line": "offline",
+      "doubleRouter": false,
+      "advisory": "update"
+    }
+  }
+]

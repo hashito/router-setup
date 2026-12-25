@@ -1,0 +1,474 @@
+[
+  {
+    "id": "ntt-pr-400ne",
+    "vendor": "ntt-hgw",
+    "model": "PR-400NE",
+    "year": 2014,
+    "kind": "isp",
+    "covers": [
+      "ひかり電話ルータ・8888 番・ntt.setup",
+      "IPv6 IPoE＋有線"
+    ],
+    "router": {
+      "http": [
+        {
+          "port": 8888,
+          "status": 401,
+          "realm": "PR-400NE"
+        }
+      ],
+      "hostnames": [
+        "ntt.setup"
+      ]
+    },
+    "pc": {
+      "adapter": "ethernet",
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": null,
+      "networks": []
+    },
+    "expect": {
+      "vendor": "ntt-hgw",
+      "model": "PR-400NE",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "ntt-xg-100ne",
+    "vendor": "ntt-hgw",
+    "model": "XG-100NE",
+    "year": 2020,
+    "kind": "isp",
+    "covers": [
+      "10G の HGW・UPnP あり・PPPoE"
+    ],
+    "router": {
+      "http": [
+        {
+          "port": 8888,
+          "status": 401,
+          "realm": "XG-100NE"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "NTT",
+        "modelName": "XG-100NE",
+        "friendlyName": "XG-100NE",
+        "wan": "ppp",
+        "externalIp": "198.51.100.60",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      },
+      "hostnames": [
+        "ntt.setup"
+      ]
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "ntt-home",
+      "networks": [
+        {
+          "ssid": "ntt-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "ntt-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "ntt-hgw",
+      "model": "XG-100NE",
+      "minConfidence": 80,
+      "line": "pppoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "ntt-rx-600ki",
+    "vendor": "ntt-hgw",
+    "model": "RX-600KI",
+    "year": 2017,
+    "kind": "isp",
+    "covers": [
+      "HGW 直下（市販ルータは AP モード推奨の案内）"
+    ],
+    "router": {
+      "http": [
+        {
+          "port": 8888,
+          "status": 401,
+          "realm": "RX-600KI"
+        }
+      ],
+      "hostnames": [
+        "ntt.setup"
+      ]
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "ntt-home",
+      "networks": [
+        {
+          "ssid": "ntt-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "ntt-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "ntt-hgw",
+      "model": "RX-600KI",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "au-bl1000hw",
+    "vendor": "au-hgw",
+    "model": "BL1000HW",
+    "year": 2018,
+    "kind": "isp",
+    "covers": [
+      "au ひかりのホームゲートウェイ"
+    ],
+    "router": {
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "BL1000HW"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "KDDI",
+        "modelName": "BL1000HW",
+        "friendlyName": "BL1000HW",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "au-home",
+      "networks": [
+        {
+          "ssid": "au-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "au-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "au-hgw",
+      "model": "BL1000HW",
+      "minConfidence": 50,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "softbank-bbunit",
+    "vendor": "softbank",
+    "model": "光 BB ユニット E-WMTA2.3",
+    "year": 2017,
+    "kind": "isp",
+    "covers": [
+      "型番の英字だけ見える"
+    ],
+    "router": {
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "E-WMTA2.3"
+        }
+      ]
+    },
+    "pc": {
+      "ipv6": true,
+      "internet6": true
+    },
+    "wifi": {
+      "connected": "softbank-home",
+      "networks": [
+        {
+          "ssid": "softbank-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "softbank-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "softbank",
+      "model": "E-WMTA2.3",
+      "minConfidence": 30,
+      "line": "ipoe",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "nuro-f660a",
+    "vendor": "nuro",
+    "model": "ZXHN F660A",
+    "year": 2015,
+    "kind": "isp",
+    "covers": [
+      "NURO の貸し出し ONU（ZTE 製）"
+    ],
+    "router": {
+      "http": [
+        {
+          "port": 80,
+          "status": 200,
+          "title": "F660A"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "ZTE",
+        "modelName": "ZXHN F660A",
+        "friendlyName": "ZXHN F660A",
+        "wan": "ip",
+        "externalIp": "203.0.113.20",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "ipv6": false,
+      "internet6": false
+    },
+    "wifi": {
+      "connected": "nuro-home",
+      "networks": [
+        {
+          "ssid": "nuro-home",
+          "freq": 5180,
+          "rssi": -52,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "nuro-home",
+          "freq": 2437,
+          "rssi": -60,
+          "auth": "RsnaPsk",
+          "key": "mock-key-0001",
+          "wps": true
+        },
+        {
+          "ssid": "aterm-neighbor-2g",
+          "freq": 2412,
+          "rssi": -78,
+          "auth": "RsnaPsk"
+        },
+        {
+          "ssid": "Free_Wi-Fi",
+          "freq": 2462,
+          "rssi": -82,
+          "auth": "Open80211"
+        }
+      ]
+    },
+    "expect": {
+      "vendor": "nuro",
+      "model": "ZXHN F660A",
+      "minConfidence": 50,
+      "line": "dhcp",
+      "doubleRouter": false,
+      "advisory": "none"
+    }
+  },
+  {
+    "id": "yamaha-rtx830",
+    "vendor": "yamaha",
+    "model": "RTX830",
+    "year": 2017,
+    "kind": "business",
+    "covers": [
+      "業務用・有線のみ・PPPoE"
+    ],
+    "router": {
+      "mac": "AC:44:F2:5A:00:30",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "RTX830"
+        }
+      ],
+      "upnp": {
+        "manufacturer": "YAMAHA Corporation",
+        "modelName": "RTX830",
+        "friendlyName": "RTX830",
+        "wan": "ppp",
+        "externalIp": "198.51.100.70",
+        "status": "Connected",
+        "server": "Linux/4.4 UPnP/1.0 miniupnpd/2.1"
+      }
+    },
+    "pc": {
+      "adapter": "ethernet"
+    },
+    "wifi": {
+      "connected": null,
+      "networks": []
+    },
+    "expect": {
+      "vendor": "yamaha",
+      "model": "RTX830",
+      "minConfidence": 50,
+      "line": "pppoe",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  },
+  {
+    "id": "yamaha-rtx1210",
+    "vendor": "yamaha",
+    "model": "RTX1210",
+    "year": 2014,
+    "kind": "business",
+    "covers": [
+      "業務用・UPnP 無効"
+    ],
+    "router": {
+      "mac": "00:A0:DE:5A:00:31",
+      "http": [
+        {
+          "port": 80,
+          "status": 401,
+          "realm": "RTX1210"
+        }
+      ]
+    },
+    "pc": {
+      "adapter": "ethernet"
+    },
+    "wifi": {
+      "connected": null,
+      "networks": []
+    },
+    "expect": {
+      "vendor": "yamaha",
+      "model": "RTX1210",
+      "minConfidence": 50,
+      "line": "unknown",
+      "doubleRouter": false,
+      "advisory": "check"
+    }
+  }
+]

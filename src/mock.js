@@ -39,7 +39,7 @@ const REPORT_FIXED = {"level":"check","headline":"この機種について公表
 const DATA = { generated: '2026-11-23', origin: 'bundled', count: 4434, stale: false, sources: ['NVD', 'CISA KEV', 'メーカーの告知'] };
 
 const handlers = {
-  app_info: () => ({ mock: !location.search.includes('shot'), version: '0.1.0' }),
+  app_info: () => ({ mock: !location.search.includes('shot'), version: '0.1.1' }),
   vendors: () => VENDORS,
   diagnose: async () => (await wait(800), DIAG),
   wifi_scan: async () => (await wait(400), WIFI),

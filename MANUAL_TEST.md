@@ -62,3 +62,8 @@
 ## 5. インストール
 - [ ] `npm run build` の EXE を入れると、スタートメニューに「ルータかんたん接続」が出て起動する
 - [ ] `/S` でサイレントに入る。アンインストールで消える
+
+## GitHub の Releases の ZIP
+
+1. Releases から `router-setup-<版>-win64.zip` をダウンロードし、`.sha256` の値と `Get-FileHash` の結果が同じ
+2. 新しいフォルダーに展開し、LICENSE が入っている。`router-setup.exe` をダブルクリックすると起動し、アプリに出る版がリリースの版と同じ

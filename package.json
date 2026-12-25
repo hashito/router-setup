@@ -1,7 +1,7 @@
 {
   "name": "router-setup",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "description": "ルータかんたん接続 — ルータを見つけて、管理画面への入り方・回線・脆弱性・Wi-Fi 接続をアシストする Windows アプリ",
   "scripts": {

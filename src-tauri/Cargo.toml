@@ -1,6 +1,6 @@
 [package]
 name = "router-setup"
-version = "0.1.0"
+version = "0.1.1"
 description = "ルータかんたん接続"
 edition = "2021"
 license = "MIT"
